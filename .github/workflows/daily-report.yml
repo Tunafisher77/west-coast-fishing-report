@@ -5,47 +5,97 @@ on:
   schedule:
     - cron: "5 6 * * *"
       timezone: "America/Los_Angeles"
+  create:
 
 permissions:
   contents: write
 
+concurrency:
+  group: west-coast-fishing-report-delivery
+  cancel-in-progress: false
+
 jobs:
   report:
+    if: >-
+      github.event_name != 'create' ||
+      (github.event.ref_type == 'branch' && startsWith(github.event.ref, 'fishing-delivery-recovery/'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check edition and delivery claim
+        id: edition
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          CREATED_REF: ${{ github.event.ref }}
+        run: |
+          set -euo pipefail
+          report_day="$(TZ=America/Los_Angeles date +%F)"
+          if [[ "$EVENT_NAME" == create && "$CREATED_REF" != "fishing-delivery-recovery/$report_day" ]]; then
+            echo "Not today’s Pacific recovery branch; skipping."
+            exit 0
+          fi
+          echo "day=$report_day" >> "$GITHUB_OUTPUT"
+          if [[ -e "archive/$report_day/delivery-claim.txt" || -e "archive/$report_day/email.html" ]]; then
+            echo "::notice::This edition is already claimed or archived. Check Gmail before any manual intervention."
+            exit 0
+          fi
+          echo "build=true" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.edition.outputs.build == 'true'
         with:
           python-version: "3.12"
       - name: Install
+        if: steps.edition.outputs.build == 'true'
         run: python -m pip install -e ".[dev]"
       - name: Test
+        if: steps.edition.outputs.build == 'true'
         run: python -m pytest
       - name: Build report
-        run: |
-          REPORT_DAY="$(TZ=America/Los_Angeles date +%F)"
-          python -m wcfr.main --date "$REPORT_DAY" --output "archive/$REPORT_DAY"
-      - name: Send through Google Apps Script
+        if: steps.edition.outputs.build == 'true'
         env:
+          REPORT_DAY: ${{ steps.edition.outputs.day }}
+        run: python -m wcfr.main --date "$REPORT_DAY" --output "archive/$REPORT_DAY"
+      - name: Archive report and claim delivery before sending
+        id: claim
+        if: steps.edition.outputs.build == 'true'
+        env:
+          REPORT_DAY: ${{ steps.edition.outputs.day }}
           APPS_SCRIPT_WEB_APP_URL: ${{ secrets.APPS_SCRIPT_WEB_APP_URL }}
           FISHING_WEBHOOK_TOKEN: ${{ secrets.FISHING_WEBHOOK_TOKEN }}
         run: |
-          REPORT_DAY="$(TZ=America/Los_Angeles date +%F)"
-          if [ -n "$APPS_SCRIPT_WEB_APP_URL" ] && [ -n "$FISHING_WEBHOOK_TOKEN" ]; then
-            python scripts/send_to_apps_script.py               --report "archive/$REPORT_DAY/email.html"               --subject "West Coast Fishing Brief — $REPORT_DAY"
-          else
-            echo "Apps Script secrets not configured; report remains available as an artifact."
+          set -euo pipefail
+          if [[ -z "$APPS_SCRIPT_WEB_APP_URL" || -z "$FISHING_WEBHOOK_TOKEN" ]]; then
+            echo "::error::Apps Script delivery configuration is missing."
+            exit 1
           fi
-      - name: Commit daily snapshot
-        run: |
+          if [[ "$REPORT_DAY" != "$(TZ=America/Los_Angeles date +%F)" ]]; then
+            echo "::error::The Pacific date changed before delivery; refusing to send a stale edition."
+            exit 1
+          fi
+          test -s "archive/$REPORT_DAY/email.html"
+          printf "Delivery claimed by GitHub Actions run %s (attempt %s). A claim does not prove receipt.\n" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "archive/$REPORT_DAY/delivery-claim.txt"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add archive
-          git diff --cached --quiet || git commit -m "Archive fishing report $(TZ=America/Los_Angeles date +%F)"
-          git push
+          git add -- "archive/$REPORT_DAY"
+          git commit -m "Archive and claim fishing brief $REPORT_DAY"
+          git push origin HEAD:refs/heads/main
+          echo "saved=true" >> "$GITHUB_OUTPUT"
+      - name: Send through Google Apps Script
+        if: steps.claim.outputs.saved == 'true'
+        env:
+          REPORT_DAY: ${{ steps.edition.outputs.day }}
+          APPS_SCRIPT_WEB_APP_URL: ${{ secrets.APPS_SCRIPT_WEB_APP_URL }}
+          FISHING_WEBHOOK_TOKEN: ${{ secrets.FISHING_WEBHOOK_TOKEN }}
+        run: |
+          python scripts/send_to_apps_script.py \
+            --report "archive/$REPORT_DAY/email.html" \
+            --subject "West Coast Fishing Brief — $REPORT_DAY"
       - name: Upload report artifact
+        if: always() && steps.edition.outputs.build == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: west-coast-fishing-report
-          path: archive/
+          path: archive/${{ steps.edition.outputs.day }}/
           retention-days: 30

@@ -18,4 +18,6 @@ Only free public sources whose terms permit automated access are used. Sportfish
 
 ## Status
 
-Initial foundation under construction. GitHub Actions will build and archive reports; delivery configuration will be added after the data and report output pass validation.
+GitHub Actions builds, archives, and sends the brief through Google Apps Script. The primary schedule is 6:05 a.m. Pacific. If the email and an active run are both missing, a backup can create exactly one `fishing-delivery-recovery/YYYY-MM-DD` branch for the current Pacific date.
+
+All delivery entry points share one concurrency group. The workflow writes a durable claim to `main` before contacting the mail gateway, so a rerun, a delayed schedule, or a timeout cannot automatically resend that edition. A claim is not proof of delivery. Verify the exact subject in Gmail before any manual action; if a claimed edition did not arrive, investigate the original run, do not delete the claim or blindly retry.
