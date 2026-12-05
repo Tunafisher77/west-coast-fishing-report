@@ -1,0 +1,5679 @@
+{
+  "date": "2026-12-05",
+  "checked_at": "2026-12-05T18:33:19.798927+00:00",
+  "catch_records": [
+    {
+      "species": "yellowfin tuna",
+      "count": 184,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Seaforth Landing",
+      "reporter": "Seaforth Landing",
+      "city": "San Diego",
+      "state": "CA",
+      "vessel": "Pacific Voyager",
+      "source_url": "https://www.seaforthlanding.com/fishcounts.php",
+      "retrieved_at": "2026-12-05T18:33:21.318188+00:00",
+      "evidence": "reported",
+      "source_excerpt": "The Pacific Voyager on a 3 day charter returned this morning with 184 Yellowfin Tuna, 45 Yellowtail, 73 Bonito, 26 Skipjack Tuna, 32 Rockfish, and 1 Striped Marlin."
+    },
+    {
+      "species": "california yellowtail",
+      "count": 45,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Seaforth Landing",
+      "reporter": "Seaforth Landing",
+      "city": "San Diego",
+      "state": "CA",
+      "vessel": "Pacific Voyager",
+      "source_url": "https://www.seaforthlanding.com/fishcounts.php",
+      "retrieved_at": "2026-12-05T18:33:21.318188+00:00",
+      "evidence": "reported",
+      "source_excerpt": "The Pacific Voyager on a 3 day charter returned this morning with 184 Yellowfin Tuna, 45 Yellowtail, 73 Bonito, 26 Skipjack Tuna, 32 Rockfish, and 1 Striped Marlin."
+    },
+    {
+      "species": "bonito",
+      "count": 73,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Seaforth Landing",
+      "reporter": "Seaforth Landing",
+      "city": "San Diego",
+      "state": "CA",
+      "vessel": "Pacific Voyager",
+      "source_url": "https://www.seaforthlanding.com/fishcounts.php",
+      "retrieved_at": "2026-12-05T18:33:21.318188+00:00",
+      "evidence": "reported",
+      "source_excerpt": "The Pacific Voyager on a 3 day charter returned this morning with 184 Yellowfin Tuna, 45 Yellowtail, 73 Bonito, 26 Skipjack Tuna, 32 Rockfish, and 1 Striped Marlin."
+    },
+    {
+      "species": "skipjack tuna",
+      "count": 26,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Seaforth Landing",
+      "reporter": "Seaforth Landing",
+      "city": "San Diego",
+      "state": "CA",
+      "vessel": "Pacific Voyager",
+      "source_url": "https://www.seaforthlanding.com/fishcounts.php",
+      "retrieved_at": "2026-12-05T18:33:21.318188+00:00",
+      "evidence": "reported",
+      "source_excerpt": "The Pacific Voyager on a 3 day charter returned this morning with 184 Yellowfin Tuna, 45 Yellowtail, 73 Bonito, 26 Skipjack Tuna, 32 Rockfish, and 1 Striped Marlin."
+    },
+    {
+      "species": "rockfish",
+      "count": 32,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Seaforth Landing",
+      "reporter": "Seaforth Landing",
+      "city": "San Diego",
+      "state": "CA",
+      "vessel": "Pacific Voyager",
+      "source_url": "https://www.seaforthlanding.com/fishcounts.php",
+      "retrieved_at": "2026-12-05T18:33:21.318188+00:00",
+      "evidence": "reported",
+      "source_excerpt": "The Pacific Voyager on a 3 day charter returned this morning with 184 Yellowfin Tuna, 45 Yellowtail, 73 Bonito, 26 Skipjack Tuna, 32 Rockfish, and 1 Striped Marlin."
+    },
+    {
+      "species": "striped marlin",
+      "count": 1,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Seaforth Landing",
+      "reporter": "Seaforth Landing",
+      "city": "San Diego",
+      "state": "CA",
+      "vessel": "Pacific Voyager",
+      "source_url": "https://www.seaforthlanding.com/fishcounts.php",
+      "retrieved_at": "2026-12-05T18:33:21.318188+00:00",
+      "evidence": "reported",
+      "source_excerpt": "The Pacific Voyager on a 3 day charter returned this morning with 184 Yellowfin Tuna, 45 Yellowtail, 73 Bonito, 26 Skipjack Tuna, 32 Rockfish, and 1 Striped Marlin."
+    },
+    {
+      "species": "california yellowtail",
+      "count": 1,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Redondo Beach Sportfishing",
+      "reporter": "Redondo Beach Sportfishing",
+      "city": "Redondo Beach",
+      "state": "CA",
+      "vessel": null,
+      "source_url": "https://www.redondosportfishing.com/fish-counts.php",
+      "retrieved_at": "2026-12-05T18:33:21.946435+00:00",
+      "evidence": "reported",
+      "source_excerpt": "Redondo Special AM 1/2 Day Trip 41 1 Yellowtail, 12 Calico Bass, 6 Bonito, 4 Sheephead, 15 Whitefish, 6 Sculpin"
+    },
+    {
+      "species": "calico bass",
+      "count": 12,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Redondo Beach Sportfishing",
+      "reporter": "Redondo Beach Sportfishing",
+      "city": "Redondo Beach",
+      "state": "CA",
+      "vessel": null,
+      "source_url": "https://www.redondosportfishing.com/fish-counts.php",
+      "retrieved_at": "2026-12-05T18:33:21.946435+00:00",
+      "evidence": "reported",
+      "source_excerpt": "Redondo Special AM 1/2 Day Trip 41 1 Yellowtail, 12 Calico Bass, 6 Bonito, 4 Sheephead, 15 Whitefish, 6 Sculpin"
+    },
+    {
+      "species": "bonito",
+      "count": 6,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Redondo Beach Sportfishing",
+      "reporter": "Redondo Beach Sportfishing",
+      "city": "Redondo Beach",
+      "state": "CA",
+      "vessel": null,
+      "source_url": "https://www.redondosportfishing.com/fish-counts.php",
+      "retrieved_at": "2026-12-05T18:33:21.946435+00:00",
+      "evidence": "reported",
+      "source_excerpt": "Redondo Special AM 1/2 Day Trip 41 1 Yellowtail, 12 Calico Bass, 6 Bonito, 4 Sheephead, 15 Whitefish, 6 Sculpin"
+    },
+    {
+      "species": "sheephead",
+      "count": 4,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Redondo Beach Sportfishing",
+      "reporter": "Redondo Beach Sportfishing",
+      "city": "Redondo Beach",
+      "state": "CA",
+      "vessel": null,
+      "source_url": "https://www.redondosportfishing.com/fish-counts.php",
+      "retrieved_at": "2026-12-05T18:33:21.946435+00:00",
+      "evidence": "reported",
+      "source_excerpt": "Redondo Special AM 1/2 Day Trip 41 1 Yellowtail, 12 Calico Bass, 6 Bonito, 4 Sheephead, 15 Whitefish, 6 Sculpin"
+    },
+    {
+      "species": "whitefish",
+      "count": 15,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Redondo Beach Sportfishing",
+      "reporter": "Redondo Beach Sportfishing",
+      "city": "Redondo Beach",
+      "state": "CA",
+      "vessel": null,
+      "source_url": "https://www.redondosportfishing.com/fish-counts.php",
+      "retrieved_at": "2026-12-05T18:33:21.946435+00:00",
+      "evidence": "reported",
+      "source_excerpt": "Redondo Special AM 1/2 Day Trip 41 1 Yellowtail, 12 Calico Bass, 6 Bonito, 4 Sheephead, 15 Whitefish, 6 Sculpin"
+    },
+    {
+      "species": "sculpin",
+      "count": 6,
+      "anglers": null,
+      "catch_per_angler": null,
+      "region": "southern_california",
+      "location_text": "Redondo Beach Sportfishing",
+      "reporter": "Redondo Beach Sportfishing",
+      "city": "Redondo Beach",
+      "state": "CA",
+      "vessel": null,
+      "source_url": "https://www.redondosportfishing.com/fish-counts.php",
+      "retrieved_at": "2026-12-05T18:33:21.946435+00:00",
+      "evidence": "reported",
+      "source_excerpt": "Redondo Special AM 1/2 Day Trip 41 1 Yellowtail, 12 Calico Bass, 6 Bonito, 4 Sheephead, 15 Whitefish, 6 Sculpin"
+    }
+  ],
+  "predictions": [
+    {
+      "species": "yellowfin tuna",
+      "region": "southern_california",
+      "zone": "waters accessible from Seaforth Landing",
+      "probability_score": 50,
+      "confidence": "low",
+      "likely_feature": "warm-water edge, bait concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "SST 72.1\u00b0F is within the 68\u201378\u00b0F habitat band",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "california yellowtail",
+      "region": "southern_california",
+      "zone": "waters accessible from Seaforth Landing",
+      "probability_score": 50,
+      "confidence": "low",
+      "likely_feature": "kelp or structure, current edge, bait concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "SST 72.1\u00b0F is within the 62\u201374\u00b0F habitat band",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "striped marlin",
+      "region": "southern_california",
+      "zone": "waters accessible from Seaforth Landing",
+      "probability_score": 50,
+      "confidence": "low",
+      "likely_feature": "warm-water edge, current convergence, bait concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "SST 72.1\u00b0F is within the 66\u201376\u00b0F habitat band",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "california yellowtail",
+      "region": "southern_california",
+      "zone": "waters accessible from Redondo Beach Sportfishing",
+      "probability_score": 50,
+      "confidence": "low",
+      "likely_feature": "kelp or structure, current edge, bait concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "SST 72.1\u00b0F is within the 62\u201374\u00b0F habitat band",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "bonito",
+      "region": "southern_california",
+      "zone": "waters accessible from Seaforth Landing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "skipjack tuna",
+      "region": "southern_california",
+      "zone": "waters accessible from Seaforth Landing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "rockfish",
+      "region": "southern_california",
+      "zone": "waters accessible from Seaforth Landing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "calico bass",
+      "region": "southern_california",
+      "zone": "waters accessible from Redondo Beach Sportfishing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "bonito",
+      "region": "southern_california",
+      "zone": "waters accessible from Redondo Beach Sportfishing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "sheephead",
+      "region": "southern_california",
+      "zone": "waters accessible from Redondo Beach Sportfishing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "whitefish",
+      "region": "southern_california",
+      "zone": "waters accessible from Redondo Beach Sportfishing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "sculpin",
+      "region": "southern_california",
+      "zone": "waters accessible from Redondo Beach Sportfishing",
+      "probability_score": 30,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 10/30",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    },
+    {
+      "species": "salmon (unspecified)",
+      "region": "northern_california",
+      "zone": "Trinidad, Crescent City, Brookings",
+      "probability_score": 28,
+      "confidence": "low",
+      "likely_feature": "structure or forage concentration",
+      "reasons": [
+        "recent comparable catch signal contributed 8/30",
+        "safety block: significant waves at or above 10 ft",
+        "safety block: steep wave-height/period relationship"
+      ],
+      "invalidators": [
+        "no current SST match is available",
+        "the expected front dissipates or shifts",
+        "no bait concentration is confirmed"
+      ],
+      "safe_to_recommend": false
+    }
+  ],
+  "marine_forecasts": {
+    "southern_california": {
+      "updated": "2026-12-05T07:12:25+00:00",
+      "valid_times": "2026-12-05T01:00:00+00:00/P8D",
+      "wind_speed": [
+        {
+          "validTime": "2026-12-05T01:00:00+00:00/PT2H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-05T03:00:00+00:00/PT1H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-05T04:00:00+00:00/PT1H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-05T05:00:00+00:00/PT2H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-05T07:00:00+00:00/PT1H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-05T08:00:00+00:00/PT1H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-05T09:00:00+00:00/PT1H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-05T10:00:00+00:00/PT1H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT1H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-05T19:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-05T20:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-05T21:00:00+00:00/PT1H",
+          "value": 1.852
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-05T23:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT5H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T05:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT1H",
+          "value": 0
+        },
+        {
+          "validTime": "2026-12-06T07:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-06T08:00:00+00:00/PT2H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T10:00:00+00:00/PT2H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T13:00:00+00:00/PT2H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT2H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T17:00:00+00:00/PT2H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T19:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T21:00:00+00:00/PT5H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-07T02:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-07T04:00:00+00:00/PT3H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-07T07:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T08:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T09:00:00+00:00/PT4H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T13:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T14:00:00+00:00/PT2H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T16:00:00+00:00/PT2H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT4H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T22:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T23:00:00+00:00/PT1H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT1H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-08T01:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-08T04:00:00+00:00/PT1H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-08T05:00:00+00:00/PT1H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT9H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT6H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT9H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT6H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT6H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT6H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-11T03:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT9H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-11T21:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT6H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT6H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT12H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT6H",
+          "value": 14.816
+        }
+      ],
+      "wind_gust": [
+        {
+          "validTime": "2026-12-05T01:00:00+00:00/PT2H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-05T03:00:00+00:00/PT1H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-05T04:00:00+00:00/PT1H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-05T05:00:00+00:00/PT2H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-05T07:00:00+00:00/PT1H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-05T08:00:00+00:00/PT1H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-05T09:00:00+00:00/PT1H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-05T10:00:00+00:00/PT1H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT1H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT2H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-05T17:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-05T19:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-05T20:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-05T21:00:00+00:00/PT1H",
+          "value": 1.852
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-05T23:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT5H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T05:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT1H",
+          "value": 0
+        },
+        {
+          "validTime": "2026-12-06T07:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-06T08:00:00+00:00/PT2H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T10:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T11:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T13:00:00+00:00/PT1H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T14:00:00+00:00/PT4H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/PT1H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T19:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T21:00:00+00:00/PT5H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-07T02:00:00+00:00/PT1H",
+          "value": 3.704
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-07T04:00:00+00:00/PT3H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-07T07:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T08:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T09:00:00+00:00/PT4H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T13:00:00+00:00/PT4H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-07T17:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T19:00:00+00:00/PT2H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T22:00:00+00:00/PT1H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-07T23:00:00+00:00/PT1H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT1H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-08T01:00:00+00:00/PT1H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-08T02:00:00+00:00/PT1H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT1H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-08T04:00:00+00:00/PT1H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-08T05:00:00+00:00/PT1H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT9H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT6H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT6H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-09T15:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT6H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-11T03:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT9H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-11T21:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT6H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT6H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT6H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-12T18:00:00+00:00/PT6H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT6H",
+          "value": 18.52
+        }
+      ],
+      "wave_height": [
+        {
+          "validTime": "2026-12-05T01:00:00+00:00/PT5H",
+          "value": 2.4384
+        },
+        {
+          "validTime": "2026-12-05T06:00:00+00:00/PT6H",
+          "value": 2.1336
+        },
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT6H",
+          "value": 1.524
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT6H",
+          "value": 1.2192
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT6H",
+          "value": 0.9144
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/P1DT18H",
+          "value": 0.6096
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/P4DT6H",
+          "value": 0.9144
+        }
+      ],
+      "wave_period": [
+        {
+          "validTime": "2026-12-05T01:00:00+00:00/PT17H",
+          "value": 8
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT6H",
+          "value": 14
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT12H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT6H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/P1D",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT18H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT18H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT18H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT18H",
+          "value": 18
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/P1DT12H",
+          "value": 17
+        }
+      ],
+      "wave_direction": [],
+      "weather": [
+        {
+          "validTime": "2026-12-05T01:00:00+00:00/P2DT5H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain_showers",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/P5DT18H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        }
+      ],
+      "hazards": [
+        {
+          "validTime": "2026-12-05T01:00:00+00:00/PT7H",
+          "value": [
+            {
+              "phenomenon": "SC",
+              "significance": "Y",
+              "event_number": null
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-05T08:00:00+00:00/PT15H",
+          "value": []
+        }
+      ],
+      "source_url": "https://api.weather.gov/gridpoints/SGX/46,13"
+    },
+    "central_california": {
+      "updated": "2026-12-05T18:27:01+00:00",
+      "valid_times": "2026-12-05T12:00:00+00:00/P7DT13H",
+      "wind_speed": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT1H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-05T16:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-05T17:00:00+00:00/PT2H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-05T19:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T20:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-05T21:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-05T23:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT1H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T01:00:00+00:00/PT1H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T02:00:00+00:00/PT1H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T03:00:00+00:00/PT2H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T05:00:00+00:00/PT6H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T11:00:00+00:00/PT1H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT4H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T16:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T17:00:00+00:00/PT2H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T19:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT2H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T22:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T23:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT6H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT6H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT9H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-09T15:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT12H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-11T03:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT6H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-12T03:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-12T15:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-12T18:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-12T21:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT3H",
+          "value": 24.076
+        }
+      ],
+      "wind_gust": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT2H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-05T16:00:00+00:00/PT2H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT2H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-05T20:00:00+00:00/PT2H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT1H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-05T23:00:00+00:00/PT2H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-06T01:00:00+00:00/PT2H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-06T03:00:00+00:00/PT2H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-06T05:00:00+00:00/PT5H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-06T10:00:00+00:00/PT1H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-06T11:00:00+00:00/PT4H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT4H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T19:00:00+00:00/PT1H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT2H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T22:00:00+00:00/PT1H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T23:00:00+00:00/PT4H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT9H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT9H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT6H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT6H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT6H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT15H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT9H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT6H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-11T03:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT6H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-11T21:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT3H",
+          "value": 48.152
+        },
+        {
+          "validTime": "2026-12-12T03:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT9H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-12T21:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT3H",
+          "value": 35.188
+        }
+      ],
+      "wave_height": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT6H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/P1D",
+          "value": 2.4384
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/PT12H",
+          "value": 2.1336
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT6H",
+          "value": 2.4384
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/P1D",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT18H",
+          "value": 2.4384
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT12H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT6H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/P1D",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT12H",
+          "value": 2.4384
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/PT18H",
+          "value": 2.7432
+        }
+      ],
+      "wave_period": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT6H",
+          "value": 14
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT12H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT6H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/P2DT12H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT6H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT12H",
+          "value": 18
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT6H",
+          "value": 19
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT12H",
+          "value": 18
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT12H",
+          "value": 17
+        }
+      ],
+      "wave_direction": [],
+      "weather": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/P1DT9H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-06T21:00:00+00:00/PT3H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT2H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-07T02:00:00+00:00/PT1H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/P4DT3H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/P1DT13H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        }
+      ],
+      "hazards": [
+        {
+          "validTime": "2026-12-05T17:00:00+00:00/P5DT5H",
+          "value": []
+        }
+      ],
+      "source_url": "https://api.weather.gov/gridpoints/MTR/88,55"
+    },
+    "northern_california": {
+      "updated": "2026-12-05T17:42:09+00:00",
+      "valid_times": "2026-12-05T11:00:00+00:00/P7DT14H",
+      "wind_speed": [
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT1H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-05T21:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T03:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT3H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-06T09:00:00+00:00/PT3H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT6H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T21:00:00+00:00/PT6H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-07T09:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-07T15:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT6H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT6H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT9H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT3H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT6H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT9H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT6H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-11T21:00:00+00:00/PT12H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT6H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-12T18:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-12T21:00:00+00:00/PT6H",
+          "value": 18.52
+        }
+      ],
+      "wind_gust": [
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT1H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT6H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T03:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T09:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-06T21:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-07T09:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-07T15:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT6H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT6H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT3H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT6H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT6H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT6H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-11T03:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT6H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-11T21:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-12T03:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-12T15:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-12T18:00:00+00:00/PT9H",
+          "value": 22.224
+        }
+      ],
+      "wave_height": [
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT1H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT6H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT12H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT6H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT12H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT6H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT6H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT6H",
+          "value": 4.2672
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT6H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT6H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT18H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT6H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT18H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT12H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT12H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT12H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/PT6H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT6H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT12H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT6H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-12T18:00:00+00:00/PT12H",
+          "value": 0
+        }
+      ],
+      "wave_period": [
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT1H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT12H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT18H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/PT6H",
+          "value": 14
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT6H",
+          "value": 17
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT6H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/P1DT6H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT6H",
+          "value": 14
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT6H",
+          "value": 20
+        }
+      ],
+      "wave_direction": [],
+      "weather": [
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT19H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT12H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/P3DT12H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT12H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT12H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT12H",
+          "value": [
+            {
+              "coverage": "likely",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/P1DT9H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        }
+      ],
+      "hazards": [
+        {
+          "validTime": "2026-12-05T11:00:00+00:00/PT5H",
+          "value": [
+            {
+              "phenomenon": "SC",
+              "significance": "Y",
+              "event_number": 450
+            }
+          ]
+        }
+      ],
+      "source_url": "https://api.weather.gov/gridpoints/EKA/53,110"
+    },
+    "oregon": {
+      "updated": "2026-12-05T18:27:26+00:00",
+      "valid_times": "2026-12-05T12:00:00+00:00/P7DT13H",
+      "wind_speed": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT2H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT1H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-05T19:00:00+00:00/PT1H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-05T20:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T21:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT3H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-06T01:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T02:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T03:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T04:00:00+00:00/PT2H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT6H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT2H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T14:00:00+00:00/PT5H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T19:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT2H",
+          "value": 5.556
+        },
+        {
+          "validTime": "2026-12-06T22:00:00+00:00/PT5H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T09:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT3H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-07T15:00:00+00:00/PT3H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT6H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-09T15:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 57.412
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT3H",
+          "value": 66.672
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT3H",
+          "value": 68.524
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT3H",
+          "value": 55.56
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT3H",
+          "value": 50.004
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-11T03:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT6H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-12T03:00:00+00:00/PT6H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-12T15:00:00+00:00/PT6H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-12T21:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT3H",
+          "value": 31.484
+        }
+      ],
+      "wind_gust": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT2H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-05T17:00:00+00:00/PT2H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-05T19:00:00+00:00/PT1H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-05T20:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-05T21:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT3H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T01:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T02:00:00+00:00/PT5H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T07:00:00+00:00/PT2H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T09:00:00+00:00/PT1H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T10:00:00+00:00/PT5H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT4H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-06T19:00:00+00:00/PT1H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT2H",
+          "value": 7.408
+        },
+        {
+          "validTime": "2026-12-06T22:00:00+00:00/PT2H",
+          "value": 9.26
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT3H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T06:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-07T09:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT6H",
+          "value": 11.112
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT6H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT3H",
+          "value": 12.964
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-09T15:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT6H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 50.004
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 61.116
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT3H",
+          "value": 74.08
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT3H",
+          "value": 75.932
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT3H",
+          "value": 68.524
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT3H",
+          "value": 55.56
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 50.004
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT6H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT6H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-12T03:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-12T15:00:00+00:00/PT6H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-12T21:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT3H",
+          "value": 37.04
+        }
+      ],
+      "wave_height": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT6H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT6H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT3H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-06T03:00:00+00:00/PT6H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-06T09:00:00+00:00/PT9H",
+          "value": 2.4384
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/PT6H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT3H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT15H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT15H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT3H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT6H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT6H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT6H",
+          "value": 4.572
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT18H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT6H",
+          "value": 4.572
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT6H",
+          "value": 5.4864
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT6H",
+          "value": 6.4008
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT12H",
+          "value": 5.1816
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT12H",
+          "value": 4.572
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT12H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT12H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-12T18:00:00+00:00/PT6H",
+          "value": 3.3528
+        }
+      ],
+      "wave_period": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT3H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/P1D",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT6H",
+          "value": 14
+        },
+        {
+          "validTime": "2026-12-06T21:00:00+00:00/PT6H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/P1DT9H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT12H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT18H",
+          "value": 18
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT12H",
+          "value": 17
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT6H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT12H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/P2D",
+          "value": 14
+        }
+      ],
+      "wave_direction": [],
+      "weather": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/P2DT18H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT12H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "likely",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT12H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "likely",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/P1DT18H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "likely",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "likely",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-12T18:00:00+00:00/PT7H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-13T01:00:00+00:00/PT3H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        }
+      ],
+      "hazards": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT18H",
+          "value": [
+            {
+              "phenomenon": "SC",
+              "significance": "Y",
+              "event_number": 1
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/P1D",
+          "value": []
+        }
+      ],
+      "source_url": "https://api.weather.gov/gridpoints/PQR/53,72"
+    },
+    "washington": {
+      "updated": "2026-12-05T18:26:46+00:00",
+      "valid_times": "2026-12-05T12:00:00+00:00/P7DT13H",
+      "wind_speed": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT1H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT1H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-05T16:00:00+00:00/PT6H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT2H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT4H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T04:00:00+00:00/PT2H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT6H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T12:00:00+00:00/PT3H",
+          "value": 14.816
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT2H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T17:00:00+00:00/PT10H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT12H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-07T15:00:00+00:00/PT3H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT3H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT9H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT3H",
+          "value": 50.004
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT6H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT6H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT6H",
+          "value": 51.856
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 57.412
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 62.968
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT3H",
+          "value": 68.524
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT3H",
+          "value": 59.264
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT3H",
+          "value": 55.56
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT3H",
+          "value": 50.004
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 51.856
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-11T03:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT6H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-12T03:00:00+00:00/PT6H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-12T15:00:00+00:00/PT6H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-12T21:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT3H",
+          "value": 37.04
+        }
+      ],
+      "wind_gust": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT1H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-05T15:00:00+00:00/PT1H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-05T16:00:00+00:00/PT6H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-05T22:00:00+00:00/PT2H",
+          "value": 25.928
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT2H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-06T02:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-06T05:00:00+00:00/PT1H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT8H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T14:00:00+00:00/PT1H",
+          "value": 16.668
+        },
+        {
+          "validTime": "2026-12-06T15:00:00+00:00/PT2H",
+          "value": 18.52
+        },
+        {
+          "validTime": "2026-12-06T17:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT13H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-07T09:00:00+00:00/PT3H",
+          "value": 24.076
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT3H",
+          "value": 22.224
+        },
+        {
+          "validTime": "2026-12-07T15:00:00+00:00/PT3H",
+          "value": 20.372
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-07T21:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-08T09:00:00+00:00/PT6H",
+          "value": 46.3
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT3H",
+          "value": 48.152
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 50.004
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT3H",
+          "value": 53.708
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 51.856
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 48.152
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT3H",
+          "value": 37.04
+        },
+        {
+          "validTime": "2026-12-09T15:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT3H",
+          "value": 55.56
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT3H",
+          "value": 57.412
+        },
+        {
+          "validTime": "2026-12-10T03:00:00+00:00/PT3H",
+          "value": 64.82
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 68.524
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT3H",
+          "value": 72.228
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT3H",
+          "value": 64.82
+        },
+        {
+          "validTime": "2026-12-10T15:00:00+00:00/PT3H",
+          "value": 61.116
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT3H",
+          "value": 53.708
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 57.412
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT6H",
+          "value": 48.152
+        },
+        {
+          "validTime": "2026-12-11T06:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT3H",
+          "value": 46.3
+        },
+        {
+          "validTime": "2026-12-11T12:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT3H",
+          "value": 40.744
+        },
+        {
+          "validTime": "2026-12-11T18:00:00+00:00/PT3H",
+          "value": 35.188
+        },
+        {
+          "validTime": "2026-12-11T21:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT3H",
+          "value": 31.484
+        },
+        {
+          "validTime": "2026-12-12T03:00:00+00:00/PT3H",
+          "value": 29.632
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT3H",
+          "value": 27.78
+        },
+        {
+          "validTime": "2026-12-12T09:00:00+00:00/PT3H",
+          "value": 33.336
+        },
+        {
+          "validTime": "2026-12-12T12:00:00+00:00/PT3H",
+          "value": 38.892
+        },
+        {
+          "validTime": "2026-12-12T15:00:00+00:00/PT6H",
+          "value": 42.596
+        },
+        {
+          "validTime": "2026-12-12T21:00:00+00:00/PT3H",
+          "value": 44.448
+        },
+        {
+          "validTime": "2026-12-13T00:00:00+00:00/PT3H",
+          "value": 40.744
+        }
+      ],
+      "wave_height": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT2H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT6H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-05T20:00:00+00:00/PT6H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-06T02:00:00+00:00/PT4H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT12H",
+          "value": 2.4384
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/PT6H",
+          "value": 2.7432
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT3H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-07T03:00:00+00:00/PT9H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT15H",
+          "value": 3.048
+        },
+        {
+          "validTime": "2026-12-08T03:00:00+00:00/PT3H",
+          "value": 3.3528
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT6H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT3H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-08T15:00:00+00:00/PT3H",
+          "value": 4.2672
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT3H",
+          "value": 4.572
+        },
+        {
+          "validTime": "2026-12-08T21:00:00+00:00/PT3H",
+          "value": 4.8768
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT3H",
+          "value": 5.1816
+        },
+        {
+          "validTime": "2026-12-09T03:00:00+00:00/PT3H",
+          "value": 4.8768
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT3H",
+          "value": 4.572
+        },
+        {
+          "validTime": "2026-12-09T09:00:00+00:00/PT12H",
+          "value": 4.2672
+        },
+        {
+          "validTime": "2026-12-09T21:00:00+00:00/PT3H",
+          "value": 4.572
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT6H",
+          "value": 5.1816
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT3H",
+          "value": 5.4864
+        },
+        {
+          "validTime": "2026-12-10T09:00:00+00:00/PT9H",
+          "value": 5.7912
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT3H",
+          "value": 5.4864
+        },
+        {
+          "validTime": "2026-12-10T21:00:00+00:00/PT3H",
+          "value": 5.1816
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/PT9H",
+          "value": 4.572
+        },
+        {
+          "validTime": "2026-12-11T09:00:00+00:00/PT6H",
+          "value": 4.2672
+        },
+        {
+          "validTime": "2026-12-11T15:00:00+00:00/PT9H",
+          "value": 3.9624
+        },
+        {
+          "validTime": "2026-12-12T00:00:00+00:00/PT6H",
+          "value": 3.6576
+        },
+        {
+          "validTime": "2026-12-12T06:00:00+00:00/PT21H",
+          "value": 3.3528
+        }
+      ],
+      "wave_period": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT18H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-06T06:00:00+00:00/PT12H",
+          "value": 14
+        },
+        {
+          "validTime": "2026-12-06T18:00:00+00:00/PT6H",
+          "value": 13
+        },
+        {
+          "validTime": "2026-12-07T00:00:00+00:00/PT12H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-07T12:00:00+00:00/PT18H",
+          "value": 14
+        },
+        {
+          "validTime": "2026-12-08T06:00:00+00:00/PT6H",
+          "value": 13
+        },
+        {
+          "validTime": "2026-12-08T12:00:00+00:00/PT6H",
+          "value": 21
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT6H",
+          "value": 20
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT12H",
+          "value": 18
+        },
+        {
+          "validTime": "2026-12-09T12:00:00+00:00/PT12H",
+          "value": 17
+        },
+        {
+          "validTime": "2026-12-10T00:00:00+00:00/PT6H",
+          "value": 16
+        },
+        {
+          "validTime": "2026-12-10T06:00:00+00:00/PT6H",
+          "value": 15
+        },
+        {
+          "validTime": "2026-12-10T12:00:00+00:00/PT6H",
+          "value": 10
+        },
+        {
+          "validTime": "2026-12-10T18:00:00+00:00/PT6H",
+          "value": 13
+        },
+        {
+          "validTime": "2026-12-11T00:00:00+00:00/P2D",
+          "value": 14
+        }
+      ],
+      "wave_direction": [],
+      "weather": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT1H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-05T13:00:00+00:00/PT1H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-05T14:00:00+00:00/PT4H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-05T18:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT20H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-06T20:00:00+00:00/PT5H",
+          "value": [
+            {
+              "coverage": "slight_chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-07T01:00:00+00:00/PT17H",
+          "value": [
+            {
+              "coverage": null,
+              "weather": null,
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-07T18:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "chance",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-08T00:00:00+00:00/PT18H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-08T18:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain_showers",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            },
+            {
+              "coverage": "slight_chance",
+              "weather": "thunderstorms",
+              "intensity": null,
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-09T00:00:00+00:00/PT6H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-09T06:00:00+00:00/PT12H",
+          "value": [
+            {
+              "coverage": "likely",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-09T18:00:00+00:00/P3DT7H",
+          "value": [
+            {
+              "coverage": "definite",
+              "weather": "rain",
+              "intensity": "light",
+              "visibility": {
+                "unitCode": "wmoUnit:km",
+                "value": null
+              },
+              "attributes": []
+            }
+          ]
+        }
+      ],
+      "hazards": [
+        {
+          "validTime": "2026-12-05T12:00:00+00:00/PT12H",
+          "value": [
+            {
+              "phenomenon": "SC",
+              "significance": "Y",
+              "event_number": 2
+            }
+          ]
+        },
+        {
+          "validTime": "2026-12-06T00:00:00+00:00/PT12H",
+          "value": []
+        }
+      ],
+      "source_url": "https://api.weather.gov/gridpoints/SEW/54,49"
+    }
+  },
+  "daily_weather": {
+    "southern_california": [
+      {
+        "date": "2026-12-05",
+        "wind_am_kt": 5,
+        "gust_am_kt": 6,
+        "wind_pm_kt": 3,
+        "gust_pm_kt": 3,
+        "wave_ft": 5.0,
+        "period_s": 8,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-06",
+        "wind_am_kt": 8,
+        "gust_am_kt": 9,
+        "wind_pm_kt": 3,
+        "gust_pm_kt": 3,
+        "wave_ft": 2.0,
+        "period_s": 16,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-07",
+        "wind_am_kt": 6,
+        "gust_am_kt": 8,
+        "wind_pm_kt": 9,
+        "gust_pm_kt": 11,
+        "wave_ft": 2.0,
+        "period_s": 15,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-08",
+        "wind_am_kt": 7,
+        "gust_am_kt": 9,
+        "wind_pm_kt": 6,
+        "gust_pm_kt": 7,
+        "wave_ft": 3.0,
+        "period_s": 15,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-09",
+        "wind_am_kt": 6,
+        "gust_am_kt": 8,
+        "wind_pm_kt": 5,
+        "gust_pm_kt": 5,
+        "wave_ft": 3.0,
+        "period_s": 16,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-10",
+        "wind_am_kt": 4,
+        "gust_am_kt": 4,
+        "wind_pm_kt": 6,
+        "gust_pm_kt": 7,
+        "wave_ft": 3.0,
+        "period_s": 18,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      },
+      {
+        "date": "2026-12-11",
+        "wind_am_kt": 4,
+        "gust_am_kt": 4,
+        "wind_pm_kt": 6,
+        "gust_pm_kt": 7,
+        "wave_ft": 3.0,
+        "period_s": 17,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      }
+    ],
+    "central_california": [
+      {
+        "date": "2026-12-05",
+        "wind_am_kt": 6,
+        "gust_am_kt": 11,
+        "wind_pm_kt": 7,
+        "gust_pm_kt": 12,
+        "wave_ft": 9.0,
+        "period_s": 14,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-06",
+        "wind_am_kt": 7,
+        "gust_am_kt": 10,
+        "wind_pm_kt": 7,
+        "gust_pm_kt": 12,
+        "wave_ft": 8.0,
+        "period_s": 15,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-07",
+        "wind_am_kt": 12,
+        "gust_am_kt": 14,
+        "wind_pm_kt": 7,
+        "gust_pm_kt": 12,
+        "wave_ft": 9.0,
+        "period_s": 15,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-08",
+        "wind_am_kt": 11,
+        "gust_am_kt": 14,
+        "wind_pm_kt": 5,
+        "gust_pm_kt": 10,
+        "wave_ft": 8.0,
+        "period_s": 15,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-09",
+        "wind_am_kt": 11,
+        "gust_am_kt": 13,
+        "wind_pm_kt": 5,
+        "gust_pm_kt": 10,
+        "wave_ft": 9.0,
+        "period_s": 18,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-10",
+        "wind_am_kt": 7,
+        "gust_am_kt": 10,
+        "wind_pm_kt": 9,
+        "gust_pm_kt": 15,
+        "wave_ft": 9.0,
+        "period_s": 17,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      },
+      {
+        "date": "2026-12-11",
+        "wind_am_kt": 17,
+        "gust_am_kt": 19,
+        "wind_pm_kt": 16,
+        "gust_pm_kt": 23,
+        "wave_ft": 9.0,
+        "period_s": 17,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      }
+    ],
+    "northern_california": [
+      {
+        "date": "2026-12-05",
+        "wind_am_kt": 13,
+        "gust_am_kt": 16,
+        "wind_pm_kt": 9,
+        "gust_pm_kt": 11,
+        "wave_ft": 11.0,
+        "period_s": 16,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-06",
+        "wind_am_kt": 11,
+        "gust_am_kt": 14,
+        "wind_pm_kt": 16,
+        "gust_pm_kt": 19,
+        "wave_ft": 9.0,
+        "period_s": 15,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-07",
+        "wind_am_kt": 16,
+        "gust_am_kt": 19,
+        "wind_pm_kt": 16,
+        "gust_pm_kt": 19,
+        "wave_ft": 14.0,
+        "period_s": 15,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-08",
+        "wind_am_kt": 10,
+        "gust_am_kt": 14,
+        "wind_pm_kt": 10,
+        "gust_pm_kt": 13,
+        "wave_ft": 11.0,
+        "period_s": 15,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-09",
+        "wind_am_kt": 6,
+        "gust_am_kt": 8,
+        "wind_pm_kt": 4,
+        "gust_pm_kt": 6,
+        "wave_ft": 13.0,
+        "period_s": 20,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-10",
+        "wind_am_kt": 16,
+        "gust_am_kt": 18,
+        "wind_pm_kt": 17,
+        "gust_pm_kt": 20,
+        "wave_ft": 11.0,
+        "period_s": 20,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      },
+      {
+        "date": "2026-12-11",
+        "wind_am_kt": 14,
+        "gust_am_kt": 17,
+        "wind_pm_kt": 14,
+        "gust_pm_kt": 17,
+        "wave_ft": 12.0,
+        "period_s": 20,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      }
+    ],
+    "oregon": [
+      {
+        "date": "2026-12-05",
+        "wind_am_kt": 7,
+        "gust_am_kt": 8,
+        "wind_pm_kt": 3,
+        "gust_pm_kt": 4,
+        "wave_ft": 10.0,
+        "period_s": 15,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-06",
+        "wind_am_kt": 5,
+        "gust_am_kt": 7,
+        "wind_pm_kt": 4,
+        "gust_pm_kt": 5,
+        "wave_ft": 8.0,
+        "period_s": 14,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-07",
+        "wind_am_kt": 5,
+        "gust_am_kt": 6,
+        "wind_pm_kt": 6,
+        "gust_pm_kt": 8,
+        "wave_ft": 11.0,
+        "period_s": 15,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-08",
+        "wind_am_kt": 15,
+        "gust_am_kt": 18,
+        "wind_pm_kt": 20,
+        "gust_pm_kt": 24,
+        "wave_ft": 11.0,
+        "period_s": 16,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-09",
+        "wind_am_kt": 12,
+        "gust_am_kt": 15,
+        "wind_pm_kt": 19,
+        "gust_pm_kt": 24,
+        "wave_ft": 13.0,
+        "period_s": 18,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-10",
+        "wind_am_kt": 30,
+        "gust_am_kt": 37,
+        "wind_pm_kt": 23,
+        "gust_pm_kt": 27,
+        "wave_ft": 21.0,
+        "period_s": 15,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": true,
+        "confidence": "low"
+      },
+      {
+        "date": "2026-12-11",
+        "wind_am_kt": 14,
+        "gust_am_kt": 17,
+        "wind_pm_kt": 12,
+        "gust_pm_kt": 14,
+        "wave_ft": 15.0,
+        "period_s": 14,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      }
+    ],
+    "washington": [
+      {
+        "date": "2026-12-05",
+        "wind_am_kt": 13,
+        "gust_am_kt": 15,
+        "wind_pm_kt": 12,
+        "gust_pm_kt": 14,
+        "wave_ft": 11.0,
+        "period_s": 15,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-06",
+        "wind_am_kt": 9,
+        "gust_am_kt": 10,
+        "wind_pm_kt": 10,
+        "gust_pm_kt": 12,
+        "wave_ft": 8.0,
+        "period_s": 14,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-07",
+        "wind_am_kt": 10,
+        "gust_am_kt": 11,
+        "wind_pm_kt": 17,
+        "gust_pm_kt": 19,
+        "wave_ft": 10.0,
+        "period_s": 14,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "high"
+      },
+      {
+        "date": "2026-12-08",
+        "wind_am_kt": 23,
+        "gust_am_kt": 26,
+        "wind_pm_kt": 27,
+        "gust_pm_kt": 29,
+        "wave_ft": 14.0,
+        "period_s": 21,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": true,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-09",
+        "wind_am_kt": 18,
+        "gust_am_kt": 21,
+        "wind_pm_kt": 28,
+        "gust_pm_kt": 30,
+        "wave_ft": 14.0,
+        "period_s": 17,
+        "best_window": "AM",
+        "wave_direction_deg": null,
+        "safety_block": true,
+        "confidence": "medium"
+      },
+      {
+        "date": "2026-12-10",
+        "wind_am_kt": 30,
+        "gust_am_kt": 33,
+        "wind_pm_kt": 28,
+        "gust_pm_kt": 31,
+        "wave_ft": 19.0,
+        "period_s": 10,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": true,
+        "confidence": "low"
+      },
+      {
+        "date": "2026-12-11",
+        "wind_am_kt": 20,
+        "gust_am_kt": 22,
+        "wind_pm_kt": 17,
+        "gust_pm_kt": 18,
+        "wave_ft": 13.0,
+        "period_s": 14,
+        "best_window": "PM",
+        "wave_direction_deg": null,
+        "safety_block": false,
+        "confidence": "low"
+      }
+    ]
+  },
+  "ocean_color": {
+    "southern_california": {},
+    "central_california": {},
+    "northern_california": {},
+    "oregon": {},
+    "washington": {}
+  },
+  "weekly_weather": {
+    "southern_california": {
+      "text": "The marine pattern is improving through the seven-day period. Typical sustained wind runs 3-9 kt; morning is favored on 3 of 7 days. Combined seas range 2.0-5.0 ft with 8-18 sec periods. Best current windows: 12-06 PM, 12-10 AM, 12-11 AM. Confidence decreases after day five; recheck the latest marine forecast before departure.",
+      "best_windows": [
+        "12-06 PM",
+        "12-10 AM",
+        "12-11 AM"
+      ],
+      "blocked_dates": []
+    },
+    "central_california": {
+      "text": "The marine pattern is deteriorating through the seven-day period. Typical sustained wind runs 5-17 kt; morning is favored on 3 of 7 days. Combined seas range 8.0-9.0 ft with 14-18 sec periods. Best current windows: 12-06 AM, 12-05 AM, 12-08 PM. Confidence decreases after day five; recheck the latest marine forecast before departure.",
+      "best_windows": [
+        "12-06 AM",
+        "12-05 AM",
+        "12-08 PM"
+      ],
+      "blocked_dates": []
+    },
+    "northern_california": {
+      "text": "The marine pattern is deteriorating through the seven-day period. Typical sustained wind runs 4-17 kt; morning is favored on 5 of 7 days. Combined seas range 9.0-14.0 ft with 15-20 sec periods. Best current windows: 12-09 PM, 12-08 AM, 12-06 AM. Confidence decreases after day five; recheck the latest marine forecast before departure.",
+      "best_windows": [
+        "12-09 PM",
+        "12-08 AM",
+        "12-06 AM"
+      ],
+      "blocked_dates": []
+    },
+    "oregon": {
+      "text": "The marine pattern is deteriorating through the seven-day period. Typical sustained wind runs 3-30 kt; morning is favored on 3 of 7 days. Combined seas range 8.0-21.0 ft with 14-18 sec periods. Best current windows: 12-06 PM, 12-05 PM, 12-07 AM. Safety screen blocks: 12-10. Confidence decreases after day five; recheck the latest marine forecast before departure.",
+      "best_windows": [
+        "12-06 PM",
+        "12-05 PM",
+        "12-07 AM"
+      ],
+      "blocked_dates": [
+        "2026-12-10"
+      ]
+    },
+    "washington": {
+      "text": "The marine pattern is deteriorating through the seven-day period. Typical sustained wind runs 9-30 kt; morning is favored on 4 of 7 days. Combined seas range 8.0-19.0 ft with 10-21 sec periods. Best current windows: 12-06 AM, 12-05 PM, 12-07 AM. Safety screen blocks: 12-08, 12-09, 12-10. Confidence decreases after day five; recheck the latest marine forecast before departure.",
+      "best_windows": [
+        "12-06 AM",
+        "12-05 PM",
+        "12-07 AM"
+      ],
+      "blocked_dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    }
+  },
+  "field_reports": [
+    {
+      "name": "Bayside Marine Monterey Bay Report",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "region": "central_california",
+      "url": "https://www.baysidemarinesc.com/",
+      "mode": "local/private-boat intelligence",
+      "published_date": "2026-12-04",
+      "age_days": 1,
+      "species": [],
+      "species_status": {},
+      "places": [],
+      "conditions": [],
+      "methods": [],
+      "boats": [],
+      "summary": "There were no boats out today that I saw. I will be in the shop at 6:00 this weekend. We will see if we can get some fishing reports!",
+      "retrieved_at": "2026-12-05T18:33:20.904098+00:00",
+      "evidence": "local reported observation",
+      "quantitative": false
+    },
+    {
+      "name": "Fishing the North Coast",
+      "city": "Eureka",
+      "state": "CA",
+      "region": "northern_california",
+      "url": "https://fishingthenorthcoast.com/2026/12/04/salmon-season-fades-steelhead-season-looms/",
+      "mode": "multi-port local/private-boat intelligence",
+      "published_date": "2026-12-04",
+      "age_days": 1,
+      "species": [
+        "salmon (unspecified)"
+      ],
+      "species_status": {
+        "salmon (unspecified)": "catch/activity reported",
+        "coho salmon": "mentioned; catch not confirmed",
+        "chinook salmon": "mentioned; catch not confirmed",
+        "tuna (unspecified)": "mentioned; catch not confirmed",
+        "halibut": "mentioned; catch not confirmed",
+        "rockfish": "mentioned; catch not confirmed",
+        "albacore tuna": "mentioned; catch not confirmed"
+      },
+      "places": [
+        "Trinidad",
+        "Crescent City",
+        "Brookings"
+      ],
+      "conditions": [
+        "wind"
+      ],
+      "methods": [],
+      "boats": [],
+      "summary": "fishingthenorthcoast December 4, 2026 Salmon Season Fades, Steelhead Season Looms Haley Richards of Cave Junction, OR., holds a chrome-bright king she caught the day after Thanksgiving on the Chetco River while fishing with her husband, Brock, and guide Andy Martin of Wild Rivers Fishing. The king smashed a 5.0 MagLip with a sardine wrap. Photo courtesy of Wild Rivers Fishing Last weekend\u2019s heavy rain brought the largest river rises of the season, pretty much putting a bow on the late fall salmon season along the North Coast. The season delivered flashes of excellent fishing, mixed with long stretches of low water. Both the Smith and Eel rivers saw solid returns of fall kings, while the Eel River fishway at Cape Horn Dam recorded 626 salmon through the third week of November. That\u2019s a respectable number, especially considering how late the run got started. The Chetco also posted strong numbers of returning kings, helping round out a generally positive year for coastal fall salmon runs. With December now here and rain beginning to show up more consistently in the extended forecast, anglers are looking ahead to the next big weather system. Everyone is eager for the first major blowou",
+      "retrieved_at": "2026-12-05T18:33:21.354678+00:00",
+      "evidence": "local reported observation",
+      "quantitative": false
+    },
+    {
+      "name": "Dockside Depoe Bay Daily Report",
+      "city": "Depoe Bay",
+      "state": "OR",
+      "region": "oregon",
+      "url": "https://www.docksidedepoebay.com/fishing-report.php",
+      "mode": "daily fleet and local conditions",
+      "known_boats": [
+        "Surfrider"
+      ],
+      "published_date": "2026-11-30",
+      "age_days": 5,
+      "species": [],
+      "species_status": {
+        "lingcod": "mentioned; catch not confirmed",
+        "rockfish": "mentioned; catch not confirmed"
+      },
+      "places": [],
+      "conditions": [],
+      "methods": [],
+      "boats": [
+        "Surfrider"
+      ],
+      "summary": "A bad as the weather has been lately we were able to get out there this past Saturday and the fishing as it has been on the good weather days was fantastic. On the Surfrider we got over 50 really nice Lingcod and came really close on getting the rockfish limit. This is the time of year where the Lingcod fishing is really productive and even with the bad weather in the forecast there is by the forecast a good day this Wednesday. So if you are interested in some great fishing give our office a call and sign up for Wednesday.",
+      "retrieved_at": "2026-12-05T18:33:21.785727+00:00",
+      "evidence": "local reported observation",
+      "quantitative": false
+    },
+    {
+      "name": "Shake N' Bake Ilwaco Report",
+      "city": "Ilwaco",
+      "state": "WA",
+      "region": "washington",
+      "url": "https://www.shakenbakesportfishing.com/fishing-reports",
+      "mode": "fleet/private/commercial tuna intelligence",
+      "known_boats": [
+        "Shake N' Bake",
+        "SNB",
+        "Legendz",
+        "Salty Dog",
+        "Gold Rush",
+        "Hot Pursuit",
+        "Fury"
+      ],
+      "published_date": "2026-10-14",
+      "age_days": 52,
+      "species": [],
+      "species_status": {},
+      "places": [],
+      "conditions": [],
+      "methods": [],
+      "boats": [],
+      "summary": "We went back to the same spot as the day before and found birds and jumpers. We stopped on birds and our sonar lit up but the fish would not bite, except for three dumb ones. What a hit or miss year. \u200bMike C 10/12. Good fishing.",
+      "retrieved_at": "2026-12-05T18:33:21.991622+00:00",
+      "evidence": "local reported observation",
+      "quantitative": false
+    },
+    {
+      "name": "ODFW Ocean Salmon Updates",
+      "city": "Oregon Coast",
+      "state": "OR",
+      "region": "oregon",
+      "url": "https://www.dfw.state.or.us/mrp/salmon/updatesnew.asp",
+      "mode": "official commercial troll catch and management updates",
+      "published_date": "2026-09-22",
+      "age_days": 74,
+      "species": [],
+      "species_status": {
+        "salmon (unspecified)": "mentioned; catch not confirmed",
+        "coho salmon": "mentioned; catch not confirmed",
+        "chinook salmon": "mentioned; catch not confirmed"
+      },
+      "places": [],
+      "conditions": [],
+      "methods": [],
+      "boats": [],
+      "summary": "Tomorrow's in-season call with NMFS and the State of Oregon, to discuss Oregon's (SOF) recreational ocean salmon fisheries is cancelled. For the 2026 recreational non-mark selective coho fishery from Cape Falcon to Humbug Mountain, the estimated catch through September 20, 2026, is approximately 22,250 coho salmon, or 87% of the 25,700 quota. The expected coho salmon catch for Saturday September 26, 2026, which was previously adopted and remains open as scheduled, does not provide sufficient balance to add any additional days to the fishery. PREVIOUS ACTION TAKEN: \u2022 Effective Saturday, September 26, 2026, from 12:01 a.m. through September 26, 2026, at 11:59 p.m., for the ocean recreational fishery from Cape Falcon to Humbug Mountain, retention of coho salmon is allowed, with a daily bag limit of two salmon (no fin clip requirement). Beginning Sunday, September 27, 2026, the season remains open through October 31, 2026, all salmon, except coho salmon, with a daily bag limit of two salmon. The minimum size for kept Chinook salmon is 24 inches in total length.",
+      "retrieved_at": "2026-12-05T18:33:25.738939+00:00",
+      "evidence": "local reported observation",
+      "quantitative": false
+    }
+  ],
+  "tides": {
+    "San Diego": [
+      {
+        "t": "2026-12-05 06:18",
+        "v": "6.257",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 13:27",
+        "v": "-0.111",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 19:36",
+        "v": "3.868",
+        "type": "H"
+      }
+    ],
+    "Los Angeles/Long Beach": [
+      {
+        "t": "2026-12-05 06:21",
+        "v": "6.005",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 13:30",
+        "v": "-0.171",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 19:49",
+        "v": "3.67",
+        "type": "H"
+      }
+    ],
+    "Santa Barbara": [
+      {
+        "t": "2026-12-05 00:06",
+        "v": "1.909",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 06:38",
+        "v": "5.899",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 13:56",
+        "v": "-0.21",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 20:17",
+        "v": "3.498",
+        "type": "H"
+      }
+    ],
+    "Monterey": [
+      {
+        "t": "2026-12-05 00:54",
+        "v": "2.2",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 07:21",
+        "v": "5.864",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 14:42",
+        "v": "-0.135",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 21:18",
+        "v": "3.626",
+        "type": "H"
+      }
+    ],
+    "San Francisco": [
+      {
+        "t": "2026-12-05 01:55",
+        "v": "2.283",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 08:25",
+        "v": "6.25",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 15:20",
+        "v": "-0.2",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 22:15",
+        "v": "4.41",
+        "type": "H"
+      }
+    ],
+    "Fort Bragg": [
+      {
+        "t": "2026-12-05 01:34",
+        "v": "2.453",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 07:56",
+        "v": "6.66",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 15:07",
+        "v": "-0.06",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 21:38",
+        "v": "4.497",
+        "type": "H"
+      }
+    ],
+    "Eureka": [
+      {
+        "t": "2026-12-05 02:24",
+        "v": "2.766",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 09:02",
+        "v": "7.916",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 15:53",
+        "v": "-0.002",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 22:46",
+        "v": "5.416",
+        "type": "H"
+      }
+    ],
+    "Brookings": [
+      {
+        "t": "2026-12-05 02:12",
+        "v": "2.795",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 08:26",
+        "v": "7.429",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 15:38",
+        "v": "-0.021",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 22:10",
+        "v": "5.324",
+        "type": "H"
+      }
+    ],
+    "Newport": [
+      {
+        "t": "2026-12-05 02:50",
+        "v": "3.256",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 09:13",
+        "v": "8.923",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 16:11",
+        "v": "0.165",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 22:48",
+        "v": "6.649",
+        "type": "H"
+      }
+    ],
+    "Astoria/Columbia River": [
+      {
+        "t": "2026-12-05 04:05",
+        "v": "2.677",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 10:16",
+        "v": "9.293",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 17:17",
+        "v": "-0.026",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 23:33",
+        "v": "7.227",
+        "type": "H"
+      }
+    ],
+    "Westport": [
+      {
+        "t": "2026-12-05 03:12",
+        "v": "3.269",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 09:39",
+        "v": "9.714",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 16:22",
+        "v": "0.323",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 22:59",
+        "v": "7.403",
+        "type": "H"
+      }
+    ],
+    "Neah Bay": [
+      {
+        "t": "2026-12-05 03:18",
+        "v": "3.579",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 09:39",
+        "v": "8.535",
+        "type": "H"
+      },
+      {
+        "t": "2026-12-05 17:01",
+        "v": "-0.066",
+        "type": "L"
+      },
+      {
+        "t": "2026-12-05 23:27",
+        "v": "5.769",
+        "type": "H"
+      }
+    ]
+  },
+  "lunar": {
+    "Astoria/Columbia River": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:35:08.819051+00:00",
+      "moonset_utc": "2026-12-05T22:11:15.990462+00:00",
+      "overhead_utc": "2026-12-05T17:27:41.641565+00:00",
+      "underfoot_utc": "2026-12-06T05:50:59.507908+00:00"
+    },
+    "Neah Bay": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.3,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:45:19.382477+00:00",
+      "moonset_utc": "2026-12-05T22:07:34.621493+00:00",
+      "overhead_utc": "2026-12-05T17:31:13.804892+00:00",
+      "underfoot_utc": "2026-12-06T05:54:31.819675+00:00"
+    },
+    "San Diego": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.5,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-06T12:36:32.406714+00:00",
+      "moonset_utc": "2026-12-05T22:18:26.742823+00:00",
+      "overhead_utc": "2026-12-05T17:00:25.188050+00:00",
+      "underfoot_utc": "2026-12-06T05:23:41.911181+00:00"
+    },
+    "Newport": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:31:55.456764+00:00",
+      "moonset_utc": "2026-12-05T22:17:15.220551+00:00",
+      "overhead_utc": "2026-12-05T17:28:52.280037+00:00",
+      "underfoot_utc": "2026-12-06T05:52:10.195797+00:00"
+    },
+    "Westport": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:38:36.888862+00:00",
+      "moonset_utc": "2026-12-05T22:10:23.658059+00:00",
+      "overhead_utc": "2026-12-05T17:29:05.060359+00:00",
+      "underfoot_utc": "2026-12-06T05:52:22.985058+00:00"
+    },
+    "Fort Bragg": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:18:00.542432+00:00",
+      "moonset_utc": "2026-12-05T22:30:22.243314+00:00",
+      "overhead_utc": "2026-12-05T17:27:50.805737+00:00",
+      "underfoot_utc": "2026-12-06T05:51:08.678492+00:00"
+    },
+    "Eureka": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:22:47.301805+00:00",
+      "moonset_utc": "2026-12-05T22:28:41.262459+00:00",
+      "overhead_utc": "2026-12-05T17:29:32.775830+00:00",
+      "underfoot_utc": "2026-12-06T05:52:50.719921+00:00"
+    },
+    "Los Angeles/Long Beach": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-06T12:43:28.385994+00:00",
+      "moonset_utc": "2026-12-05T22:20:35.495049+00:00",
+      "overhead_utc": "2026-12-05T17:04:46.583986+00:00",
+      "underfoot_utc": "2026-12-06T05:28:03.489520+00:00"
+    },
+    "San Francisco": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:08:47.969597+00:00",
+      "moonset_utc": "2026-12-05T22:28:53.226533+00:00",
+      "overhead_utc": "2026-12-05T17:22:19.063455+00:00",
+      "underfoot_utc": "2026-12-06T05:45:36.704205+00:00"
+    },
+    "Brookings": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:26:10.807434+00:00",
+      "moonset_utc": "2026-12-05T22:25:32.580070+00:00",
+      "overhead_utc": "2026-12-05T17:29:49.345677+00:00",
+      "underfoot_utc": "2026-12-06T05:53:07.301361+00:00"
+    },
+    "Monterey": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-05T12:03:52.230989+00:00",
+      "moonset_utc": "2026-12-05T22:29:21.801884+00:00",
+      "overhead_utc": "2026-12-05T17:19:57.589277+00:00",
+      "underfoot_utc": "2026-12-06T05:43:15.131123+00:00"
+    },
+    "Santa Barbara": {
+      "phase": "waning crescent",
+      "illumination_percent": 7.4,
+      "age_days": 26.2,
+      "moonrise_utc": "2026-12-06T12:51:18.932686+00:00",
+      "moonset_utc": "2026-12-05T22:25:13.598402+00:00",
+      "overhead_utc": "2026-12-05T17:10:53.565399+00:00",
+      "underfoot_utc": "2026-12-06T05:34:10.727145+00:00"
+    }
+  },
+  "buoys": {
+    "southern_california": [
+      {
+        "station": "46086",
+        "timestamp_utc": "2026-12-05-18-00",
+        "wind_direction_deg": 350.0,
+        "wind_speed_m_s": 3.0,
+        "gust_m_s": 5.0,
+        "wave_height_m": null,
+        "dominant_period_s": null,
+        "mean_wave_direction_deg": null,
+        "water_temp_c": null
+      },
+      {
+        "station": "46225",
+        "timestamp_utc": "2026-12-05-17-56",
+        "wind_direction_deg": null,
+        "wind_speed_m_s": null,
+        "gust_m_s": null,
+        "wave_height_m": 1.8,
+        "dominant_period_s": 15.0,
+        "mean_wave_direction_deg": 278.0,
+        "water_temp_c": 22.3
+      },
+      {
+        "station": "46232",
+        "timestamp_utc": "2026-12-05-17-26",
+        "wind_direction_deg": null,
+        "wind_speed_m_s": null,
+        "gust_m_s": null,
+        "wave_height_m": 2.3,
+        "dominant_period_s": 11.0,
+        "mean_wave_direction_deg": 280.0,
+        "water_temp_c": 22.3
+      }
+    ],
+    "central_california": [
+      {
+        "station": "46042",
+        "timestamp_utc": "2026-12-05-17-50",
+        "wind_direction_deg": 360.0,
+        "wind_speed_m_s": 7.0,
+        "gust_m_s": 9.0,
+        "wave_height_m": 3.8,
+        "dominant_period_s": 16.0,
+        "mean_wave_direction_deg": 289.0,
+        "water_temp_c": 19.1
+      }
+    ],
+    "northern_california": [
+      {
+        "station": "46014",
+        "timestamp_utc": "2026-12-05-17-50",
+        "wind_direction_deg": 20.0,
+        "wind_speed_m_s": 5.0,
+        "gust_m_s": 7.0,
+        "wave_height_m": 3.5,
+        "dominant_period_s": 16.0,
+        "mean_wave_direction_deg": 291.0,
+        "water_temp_c": 17.1
+      },
+      {
+        "station": "46022",
+        "timestamp_utc": "2026-12-05-18-00",
+        "wind_direction_deg": 50.0,
+        "wind_speed_m_s": 5.0,
+        "gust_m_s": 6.0,
+        "wave_height_m": null,
+        "dominant_period_s": null,
+        "mean_wave_direction_deg": null,
+        "water_temp_c": 16.5
+      }
+    ],
+    "oregon": [
+      {
+        "station": "46015",
+        "timestamp_utc": "2026-12-05-18-00",
+        "wind_direction_deg": 60.0,
+        "wind_speed_m_s": 5.0,
+        "gust_m_s": 6.0,
+        "wave_height_m": null,
+        "dominant_period_s": null,
+        "mean_wave_direction_deg": null,
+        "water_temp_c": 15.0
+      },
+      {
+        "station": "46050",
+        "timestamp_utc": "2026-12-05-17-50",
+        "wind_direction_deg": 140.0,
+        "wind_speed_m_s": 4.0,
+        "gust_m_s": 6.0,
+        "wave_height_m": 3.2,
+        "dominant_period_s": 15.0,
+        "mean_wave_direction_deg": 282.0,
+        "water_temp_c": null
+      }
+    ],
+    "washington": [
+      {
+        "station": "46029",
+        "timestamp_utc": "2026-12-05-17-50",
+        "wind_direction_deg": 170.0,
+        "wind_speed_m_s": 7.0,
+        "gust_m_s": 9.0,
+        "wave_height_m": 3.4,
+        "dominant_period_s": 14.0,
+        "mean_wave_direction_deg": 297.0,
+        "water_temp_c": 13.1
+      },
+      {
+        "station": "46041",
+        "timestamp_utc": "2026-12-05-17-50",
+        "wind_direction_deg": 130.0,
+        "wind_speed_m_s": 10.0,
+        "gust_m_s": 13.0,
+        "wave_height_m": 3.5,
+        "dominant_period_s": 14.0,
+        "mean_wave_direction_deg": 285.0,
+        "water_temp_c": 13.1
+      },
+      {
+        "station": "46087",
+        "timestamp_utc": "2026-12-05-17-50",
+        "wind_direction_deg": 110.0,
+        "wind_speed_m_s": 10.0,
+        "gust_m_s": 12.0,
+        "wave_height_m": 2.8,
+        "dominant_period_s": 14.0,
+        "mean_wave_direction_deg": 263.0,
+        "water_temp_c": 11.6
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "Bayside Marine Monterey Bay Report",
+      "ok": true,
+      "detail": "latest local report 2026-12-04 (1 days old)"
+    },
+    {
+      "source": "CDFW Ocean Salmon Tracker",
+      "ok": true,
+      "detail": "reference/management source reachable; no same-day catch claim extracted"
+    },
+    {
+      "source": "Dockside Depoe Bay Daily Report",
+      "ok": true,
+      "detail": "latest local report 2026-11-30 (5 days old)"
+    },
+    {
+      "source": "Fisherman's Landing",
+      "ok": true,
+      "detail": "0 catch facts"
+    },
+    {
+      "source": "Fishing the North Coast",
+      "ok": true,
+      "detail": "latest multi-port report 2026-12-04 (1 days old)"
+    },
+    {
+      "source": "Local/private reports",
+      "ok": true,
+      "detail": "5 narrative reports"
+    },
+    {
+      "source": "NDBC 46014",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46015",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46022",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46029",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46041",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46042",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46050",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46086",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46087",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46225",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46232",
+      "ok": true,
+      "detail": "latest observation retrieved"
+    },
+    {
+      "source": "NDBC 46240",
+      "ok": false,
+      "detail": "request failed after 3 attempts: https://www.ndbc.noaa.gov/data/realtime2/46240.txt"
+    },
+    {
+      "source": "NOAA CO-OPS Astoria/Columbia River",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Brookings",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Eureka",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Fort Bragg",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Los Angeles/Long Beach",
+      "ok": true,
+      "detail": "3 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Monterey",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Neah Bay",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Newport",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS San Diego",
+      "ok": true,
+      "detail": "3 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS San Francisco",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Santa Barbara",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CO-OPS Westport",
+      "ok": true,
+      "detail": "4 predictions"
+    },
+    {
+      "source": "NOAA CoastWatch central_california",
+      "ok": false,
+      "detail": "jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(36.45)][(-122.05)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(36.7)][(-122.05)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(36.7)][(-122.39999999999999)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(36.900000000000006)][(-121.8)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(36.95)][(-122.05)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(36.5)][(-122.3)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(36.7)][(-121.7)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(36.900000000000006)][(-121.8)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(36.5)][(-122.3)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(36.7)][(-122.39999999999999)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(36.7)][(-122.05)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(36.95)][(-122.05)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(36.7)][(-121.7)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(36.45)][(-122.05)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(36.95)][(-122.05)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(36.7)][(-122.39999999999999)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(36.5)][(-122.3)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(36.45)][(-122.05)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(36.7)][(-121.7)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(36.7)][(-122.05)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(36.900000000000006)][(-121.8)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(36.7)][(-121.7)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(36.95)][(-122.05)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(36.45)][(-122.05)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(36.900000000000006)][(-121.8)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(36.5)][(-122.3)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(36.7)][(-122.05)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(36.7)][(-122.39999999999999)]"
+    },
+    {
+      "source": "NOAA CoastWatch northern_california",
+      "ok": false,
+      "detail": "jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(41.0)][(-124.2)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(40.8)][(-124.8)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(40.8)][(-124.10000000000001)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(40.55)][(-124.45)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(40.8)][(-124.45)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(40.599999999999994)][(-124.7)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(41.05)][(-124.45)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(40.8)][(-124.8)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(40.599999999999994)][(-124.7)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(40.8)][(-124.45)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(40.55)][(-124.45)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(40.8)][(-124.10000000000001)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(41.05)][(-124.45)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(41.0)][(-124.2)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(40.8)][(-124.10000000000001)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(41.05)][(-124.45)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(40.599999999999994)][(-124.7)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(41.0)][(-124.2)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(40.55)][(-124.45)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(40.8)][(-124.45)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(40.8)][(-124.8)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(41.0)][(-124.2)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(40.8)][(-124.45)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(40.55)][(-124.45)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(40.599999999999994)][(-124.7)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(41.05)][(-124.45)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(40.8)][(-124.10000000000001)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(40.8)][(-124.8)]"
+    },
+    {
+      "source": "NOAA CoastWatch oregon",
+      "ok": false,
+      "detail": "jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(44.6)][(-124.25)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(44.4)][(-124.5)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(44.6)][(-124.6)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(44.85)][(-124.25)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(44.800000000000004)][(-124.0)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(44.6)][(-123.9)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(44.35)][(-124.25)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(44.6)][(-124.6)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(44.4)][(-124.5)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(44.6)][(-123.9)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(44.85)][(-124.25)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(44.35)][(-124.25)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(44.800000000000004)][(-124.0)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(44.6)][(-124.25)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(44.800000000000004)][(-124.0)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(44.6)][(-124.25)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(44.6)][(-123.9)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(44.4)][(-124.5)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(44.6)][(-124.6)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(44.85)][(-124.25)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(44.35)][(-124.25)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(44.6)][(-123.9)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(44.35)][(-124.25)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(44.85)][(-124.25)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(44.800000000000004)][(-124.0)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(44.6)][(-124.25)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(44.6)][(-124.6)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(44.4)][(-124.5)]"
+    },
+    {
+      "source": "NOAA CoastWatch southern_california",
+      "ok": false,
+      "detail": "jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(32.65)][(-117.10000000000001)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(32.9)][(-117.45)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(32.4)][(-117.45)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(32.85)][(-117.2)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(32.449999999999996)][(-117.7)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(32.65)][(-117.45)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(32.65)][(-117.8)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(32.4)][(-117.45)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(32.85)][(-117.2)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(32.9)][(-117.45)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(32.449999999999996)][(-117.7)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(32.65)][(-117.45)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(32.65)][(-117.10000000000001)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(32.65)][(-117.8)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(32.65)][(-117.10000000000001)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(32.85)][(-117.2)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(32.449999999999996)][(-117.7)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(32.65)][(-117.45)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(32.4)][(-117.45)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(32.9)][(-117.45)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(32.65)][(-117.8)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(32.65)][(-117.10000000000001)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(32.85)][(-117.2)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(32.4)][(-117.45)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(32.65)][(-117.45)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(32.65)][(-117.8)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(32.449999999999996)][(-117.7)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(32.9)][(-117.45)]"
+    },
+    {
+      "source": "NOAA CoastWatch washington",
+      "ok": false,
+      "detail": "jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(46.9)][(-124.35)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(46.65)][(-124.35)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(47.15)][(-124.35)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(46.9)][(-124.0)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(46.699999999999996)][(-124.6)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(47.1)][(-124.1)]; jplMURSST41: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41.csvp?analysed_sst[(last)][(46.9)][(-124.69999999999999)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(46.699999999999996)][(-124.6)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(46.9)][(-124.0)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(46.65)][(-124.35)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(46.9)][(-124.35)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(46.9)][(-124.69999999999999)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(47.15)][(-124.35)]; erdATastdhday: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdATastdhday.csvp?sst[(last)][(47.1)][(-124.1)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(46.9)][(-124.35)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(46.699999999999996)][(-124.6)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(46.65)][(-124.35)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(47.1)][(-124.1)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(46.9)][(-124.69999999999999)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(46.9)][(-124.0)]; productivity_viirs_snpp_daily: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/productivity_viirs_snpp_daily.csvp?chlor_a[(last)][(47.15)][(-124.35)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(46.699999999999996)][(-124.6)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(46.9)][(-124.0)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(46.9)][(-124.35)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(47.1)][(-124.1)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(47.15)][(-124.35)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(46.9)][(-124.69999999999999)]; erdMH1chla8day_R2022NRT: request failed after 2 attempts: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1chla8day_R2022NRT.csvp?chlorophyll[(last)][(46.65)][(-124.35)]"
+    },
+    {
+      "source": "NWS grid central_california",
+      "ok": true,
+      "detail": "marine grid retrieved"
+    },
+    {
+      "source": "NWS grid northern_california",
+      "ok": true,
+      "detail": "marine grid retrieved"
+    },
+    {
+      "source": "NWS grid oregon",
+      "ok": true,
+      "detail": "marine grid retrieved"
+    },
+    {
+      "source": "NWS grid southern_california",
+      "ok": true,
+      "detail": "marine grid retrieved"
+    },
+    {
+      "source": "NWS grid washington",
+      "ok": true,
+      "detail": "marine grid retrieved"
+    },
+    {
+      "source": "ODFW Marine Report",
+      "ok": true,
+      "detail": "0 structured catch rates"
+    },
+    {
+      "source": "ODFW Ocean Salmon Updates",
+      "ok": true,
+      "detail": "latest local report 2026-09-22 (74 days old)"
+    },
+    {
+      "source": "Official landing pages",
+      "ok": true,
+      "detail": "12 catch facts"
+    },
+    {
+      "source": "Oregon Albacore Dock Network",
+      "ok": true,
+      "detail": "reference/management source reachable; no same-day catch claim extracted"
+    },
+    {
+      "source": "PyEphem Astoria/Columbia River",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Brookings",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Eureka",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Fort Bragg",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Los Angeles/Long Beach",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Monterey",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Neah Bay",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Newport",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem San Diego",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem San Francisco",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Santa Barbara",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "PyEphem Westport",
+      "ok": true,
+      "detail": "lunar events calculated"
+    },
+    {
+      "source": "Redondo Beach Sportfishing",
+      "ok": true,
+      "detail": "6 catch facts"
+    },
+    {
+      "source": "Seaforth Landing",
+      "ok": true,
+      "detail": "6 catch facts"
+    },
+    {
+      "source": "Shake N' Bake Ilwaco Report",
+      "ok": true,
+      "detail": "latest local report 2026-10-14 (52 days old)"
+    },
+    {
+      "source": "Virg's Landing",
+      "ok": true,
+      "detail": "0 catch facts"
+    },
+    {
+      "source": "WDFW Marine Creel Reports",
+      "ok": true,
+      "detail": "reference/management source reachable; no same-day catch claim extracted"
+    },
+    {
+      "source": "WDFW Ocean Salmon Quota Report",
+      "ok": false,
+      "detail": "WDFW current area summaries not found"
+    }
+  ]
+}
