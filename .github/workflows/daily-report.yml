@@ -32,6 +32,11 @@ jobs:
         run: |
           set -euo pipefail
           report_day="$(TZ=America/Los_Angeles date +%F)"
+          # Seasonal delivery pause requested through February 2027.
+          if [[ "$report_day" < "2027-03-01" ]]; then
+            echo "Fishing report paused until March 1, 2027 (Pacific)."
+            exit 0
+          fi
           if [[ "$EVENT_NAME" == create && "$CREATED_REF" != "fishing-delivery-recovery/$report_day" ]]; then
             echo "Not today’s Pacific recovery branch; skipping."
             exit 0
